@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101b24">
+    <meta name="description" content="THADAM is a local-first cyber patrolling and payment-trail intelligence demo for investigator-led review.">
+    <title>THADAM | Cyber Intelligence Workspace</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="#" aria-label="THADAM home" data-view="overview">
+          <span class="brand-mark"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4 34 12v16l-14 8L6 28V12L20 4Z"/><path d="M20 12v16m-7-12 14 8m0-8-14 8"/></svg></span>
+          <span class="brand-copy"><strong>THADAM</strong><small>CYBER INTELLIGENCE</small></span>
+        </a>
+        <div class="workspace-switcher"><span class="workspace-dot"></span><span><b>TN Cyber Crime Wing</b><small>Investigation workspace</small></span><span class="switch-chevron">⌄</span></div>
+        <div class="nav-label">WORKSPACE</div>
+        <nav class="main-nav" aria-label="Main navigation">
+          <button class="nav-item active" data-view="overview"><span class="nav-icon">◫</span><span>Overview</span></button>
+          <button class="nav-item" data-view="complaints"><span class="nav-icon">▤</span><span>Complaints</span><span class="nav-badge" id="complaint-count">08</span></button>
+          <button class="nav-item" data-view="payment-trails"><span class="nav-icon">⌁</span><span>Payment trails</span></button>
+          <button class="nav-item" data-view="evidence"><span class="nav-icon">▣</span><span>Evidence vault</span></button>
+          <button class="nav-item" data-view="monitoring"><span class="nav-icon">◉</span><span>Watchlist</span><span class="live-dot"></span></button>
+          <button class="nav-item" data-view="notices"><span class="nav-icon">▧</span><span>Notice drafts</span><span class="nav-badge muted">2</span></button>
+        </nav>
+        <div class="nav-label tools-label">INTELLIGENCE</div>
+        <nav class="main-nav" aria-label="Intelligence navigation">
+          <button class="nav-item" data-view="network"><span class="nav-icon">⌘</span><span>Entity network</span></button>
+          <button class="nav-item" data-view="agents"><span class="nav-icon">✳</span><span>Agent activity</span></button>
+        </nav>
+        <div class="sidebar-spacer"></div>
+        <div class="local-card"><div class="local-card-heading"><span class="shield-icon">⬡</span><span>LOCAL ENVIRONMENT</span><span class="local-indicator"></span></div><p>Case data stays on this workstation. Public-site access is simulated in this demo.</p><div class="local-card-footer"><span>●</span> Local mode <span class="mono">v0.9.4</span></div></div>
+        <button class="profile-button"><span class="avatar">AV</span><span><b>Anand V</b><small>Cyber patrolling officer</small></span><span class="profile-more">···</span></button>
+      </aside>
+      <main class="main-content">
+        <header class="topbar">
+          <div class="breadcrumb"><span>Workspace</span><span class="crumb-slash">/</span><b id="breadcrumb-current">Overview</b></div>
+          <div class="topbar-actions">
+            <div class="system-status"><span class="status-pulse"></span> All systems operational</div>
+            <button class="icon-button" id="help-button" aria-label="Help">?</button>
+            <button class="icon-button notification-button" aria-label="Notifications">♧<i></i></button>
+            <span class="topbar-divider"></span>
+            <span class="today-date" id="today-date"></span>
+          </div>
+        </header>
+        <section class="page-content" id="page-content" aria-live="polite"></section>
+        <footer class="footer-note"><span>THADAM <span class="footer-dot">·</span> Hackathon demo</span><span>Evidence-led intelligence. Officer-led decisions.</span><span class="demo-disclaimer">SYNTHETIC DATA <span class="footer-dot">·</span> NO LIVE INVESTIGATION</span></footer>
+      </main>
+    </div>
+    <div class="toast-region" id="toast-region" aria-live="polite"></div>
+    <div class="modal-backdrop" id="modal-backdrop" hidden></div>
+    <input type="file" id="file-input" accept=".csv,.txt,.xlsx" hidden>
+    <script src="app.js"></script>
+  </body>
+</html>

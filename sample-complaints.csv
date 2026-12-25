@@ -1,0 +1,3 @@
+complaint_id,date,district,complaint,url
+DEMO-CSV-001,25 Dec 2026,Chennai,"I was asked to pay a training fee through a QR code for a fictional work-from-home offer.",https://sample-job.example/apply
+DEMO-CSV-002,25 Dec 2026,Coimbatore,"A fictional investment page promised guaranteed returns and requested an advance deposit.",https://sample-invest.example/start
